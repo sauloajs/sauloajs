@@ -4,7 +4,7 @@ I’m a software engineer focused on clean architecture, scalability, and perfor
 
 ## About me
 
-- Lead Software Engineer and Project Manager.
+- Software Engineer.
 - Based in São Paulo, Brazil.
 - Focused on scalable web systems and strong engineering practices.
 - Interested in architecture, performance, and product-minded development.
