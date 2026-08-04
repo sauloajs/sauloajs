@@ -1,27 +1,24 @@
 # Saulo Anjos
 
-I’m a software engineer focused on clean architecture, scalability, and performance. I enjoy building maintainable systems, shipping practical solutions, and keeping code simple and reliable.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/degenajs)
 
-## About me
+### Senior Backend Software Engineer · APIs · Distributed Systems · Cloud
 
-- Lead Software Engineer and Project Manager.
-- Based in São Paulo, Brazil.
-- Focused on scalable web systems and strong engineering practices.
-- Interested in architecture, performance, and product-minded development.
+I’m a backend engineer with 7 years of experience building high-volume APIs and distributed systems. My work focuses on PHP/Laravel and Node.js/TypeScript, with event-driven and serverless architectures, asynchronous processing, and observability.
 
-## Tech stack
+São Paulo, Brazil
 
-- Frontend: HTML, CSS, JavaScript, TypeScript, React
-- Backend: PHP, Node JS, C#
-- Frameworks: ASP.NET Core, Laravel, Livewire, Inertia.js
-- Database: PostgreSQL, SQL Server, MySQL, Redis, MongoDB 
-- DevOps: Docker, GitHub Actions, CI/CD
-- Testing: PHPUnit, Pest, Jest, xUnit, Playwright
+- Build and evolve high-volume B2B platforms for logistics.
+- Develop REST APIs and integrations with PHP/Laravel and Node.js/TypeScript.
+- Deliver serverless and event-driven services with Azure Functions, Azure Service Bus, Blob Storage, and AWS Lambda.
+- Build Node.js worker-thread pipelines for large-scale report generation.
+- Model and tune MySQL, Cosmos DB, and Redis for low-latency workloads.
+- Improve production visibility with Grafana, Prometheus, and Loki; automate delivery with CI/CD.
 
-## What I care about
+## Technical skills
 
-- Clean architecture.
-- Performance.
-- Scalability.
-- Maintainable code.
-- Clear communication.
+- **Languages and frameworks:** PHP, Laravel, Node.js, TypeScript, Express, C#, Python
+- **Cloud and infrastructure:** Azure Functions, Azure Service Bus, Azure Blob Storage, AWS Lambda, Docker, Kubernetes, CI/CD, dedicated servers
+- **Architecture:** REST APIs, microservices, serverless, event-driven systems, asynchronous processing
+- **Observability:** Grafana, Prometheus, Loki
+- **Data:** MySQL, PostgreSQL, SQL Server, Cosmos DB, MongoDB, Redis
